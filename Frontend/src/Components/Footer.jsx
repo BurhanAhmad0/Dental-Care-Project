@@ -99,7 +99,7 @@ const Footer = () => {
 
       <div className="Copyright border-t border-gray-300 py-7 text-center">
         <p className="text-sm text-gray-600">
-          &copy; Medico Inc. All Rights Reserved.
+          &copy; Dental Care Inc. All Rights Reserved.
         </p>
       </div>
     </footer>
